@@ -6,6 +6,7 @@ Welcome to the Battleships-Wiki-3.1 wiki!
 The game ‘Battleships’ will be developed for the PC. It will have a visual style resembling some older arcade games. The audio will be lower quality than today’s average game to keep up with the theme of it being an older arcade game.
 
 ## Game screens and flow
+![](https://raw.githubusercontent.com/wiki/100594493/Battleships-Wiki-3.1/images/gameflow.png)
 
 ## User Interface
 * Splash is displays a background image while loading the rest of the same
