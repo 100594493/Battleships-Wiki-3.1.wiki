@@ -21,5 +21,12 @@ The game ‘Battleships’ will be developed for the PC. It will have a visual s
 * Once all ships of a play have been sunk it moves onto the high scores screen. The music has changed back to the same as the menu and the user is prompted to enter their name.
 
 ## Game-play
+* Turn based (Only one player can fire at a time)
+* If a player misses, it becomes their opponent’s turn
+* If a player misses, the tile they fired upon changes colour
+* If the player hit an opponent’s ship, they can fire again
+* If a player hits, the tile they fired upon changes colour
+* First to sink all their opponent’s ships wins
+* When a ship is destroyed, its name is displayed on screen
 
 ## Asserts
