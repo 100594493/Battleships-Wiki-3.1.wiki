@@ -30,3 +30,8 @@ The game ‘Battleships’ will be developed for the PC. It will have a visual s
 * When a ship is destroyed, its name is displayed on screen
 
 ## Asserts
+* Background images are needed for every screen
+* The ships require their own images to distinguish them from each other.
+* Background music will be needed for every screen.
+* Audio clips will be needed for when a player fires, misses or hits.
+* A list of rules for the rules screen.
